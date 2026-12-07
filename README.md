@@ -1,5 +1,8 @@
 # card-games
-Card Games on the web: https://nate314.github.io/card-games/
+
+> **Deprecated.** Replaced by [multiplayer-tabletop-games](https://github.com/Nate314/multiplayer-tabletop-games),
+> live at https://multiplayer-tabletop-games.nathangawith.com/. The old address, https://nate314.github.io/card-games/,
+> now redirects there. The source stays in `client/` for reference; `npm run build` would overwrite the redirect in `docs/`.
 
 ## Run locally
 
